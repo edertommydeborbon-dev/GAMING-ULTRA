@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Infierno de Acero 🔥</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Aquí se dibuja todo el juego -->
+  <canvas id="juego"></canvas>
+
+  <!-- Marcadores -->
+  <div id="hud">
+    <div class="panel">
+      <span class="etiqueta">BLINDAJE</span>
+      <div class="barra"><div id="vida"></div></div>
+      <span class="etiqueta">ATAQUE AÉREO [ESPACIO]</span>
+      <div id="misiles">🚀🚀🚀</div>
+    </div>
+    <div class="panel derecha">
+      <div>PUNTOS: <strong id="puntos">0</strong></div>
+      <div>OLEADA: <strong id="oleada">1</strong></div>
+      <div>RÉCORD: <strong id="record">0</strong></div>
+    </div>
+  </div>
+
+  <div id="aviso"></div>
+
+  <!-- Pantalla de inicio -->
+  <div id="pantalla-inicio" class="pantalla">
+    <h1>INFIERNO<br>DE ACERO</h1>
+    <p class="subtitulo">La ciudad arde. Tu tanque es la última defensa.</p>
+    <ul>
+      <li><b>A / D</b> o <b>← →</b> : mover el tanque</li>
+      <li><b>Mouse</b> : apuntar · <b>Clic</b> : disparar</li>
+      <li><b>ESPACIO</b> o clic derecho : lluvia de misiles</li>
+      <li><b>P</b> : pausa · <b>M</b> : sonido</li>
+    </ul>
+    <button id="btn-jugar">¡A LA GUERRA!</button>
+  </div>
+
+  <!-- Pantalla de derrota -->
+  <div id="pantalla-fin" class="pantalla oculto">
+    <h1>CAÍSTE<br>EN COMBATE</h1>
+    <p id="resultado" class="subtitulo"></p>
+    <button id="btn-reiniciar">REVANCHA 🔥</button>
+  </div>
+
+  <script src="codigo.js"></script>
+</body>
+</html>
